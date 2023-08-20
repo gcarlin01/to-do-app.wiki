@@ -1,3 +1,3 @@
 Welcome to the to-do-app wiki!
 
-[Features](/to-do-app/wiki/Features)
+[Features](https://github.com/gcarlin01/to-do-app/wiki/Features)
