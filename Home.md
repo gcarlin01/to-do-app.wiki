@@ -1,6 +1,6 @@
 Welcome to the to-do-app wiki!
 
-# Features
+## Features
 
 1. **User Authentication and Profiles:**
    - User registration and login system.
